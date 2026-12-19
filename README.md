@@ -10,11 +10,11 @@ I build database-driven web applications with **PHP, MySQL and JavaScript**, tes
 
 ### 🛠️ Skills
 
-**Web Development:** PHP · JavaScript · HTML · CSS · Form Validation · Sessions · Arabic (RTL) Interfaces
-**Databases:** SQL · MySQL / MariaDB · SQLite · Database Design · phpMyAdmin
-**Testing & Security:** Manual Testing · Test Case Design · Bug Reporting · TestRail · Jira · XSS Mitigation · CSRF Protection
-**Programming:** Python · Java · C++
-**Tools:** VS Code · XAMPP · DB Browser for SQLite · Git
+- **Web Development:** PHP · JavaScript · HTML · CSS · Form Validation · Sessions · Arabic (RTL) Interfaces
+- **Databases:** SQL · MySQL / MariaDB · SQLite · Database Design · phpMyAdmin
+- **Testing & Security:** Manual Testing · Test Case Design · Bug Reporting · TestRail · Jira · XSS Mitigation · CSRF Protection
+- **Programming:** Python · Java · C++
+- **Tools:** VS Code · XAMPP · DB Browser for SQLite · Git
 
 ---
 
